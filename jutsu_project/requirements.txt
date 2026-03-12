@@ -1,5 +1,9 @@
 opencv-python
 mediapipe
 numpy
+<<<<<<< HEAD
 pygame
 
+=======
+pygame
+>>>>>>> 59af82bf8aee6e4bc891f29b4583fa518515728d
